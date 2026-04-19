@@ -1,0 +1,67 @@
+body{
+margin:0;
+background:black;
+font-family:sans-serif;
+overflow:hidden;
+}
+
+/* PAGE */
+/* INTRO PAGE FULL SCREEN */
+.page{
+height:100vh;
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+overflow:hidden;
+}
+
+/* FOREST IMAGE */
+.bg{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+/* TITLE */
+.title{
+color:white;
+font-size:70px;
+text-align:center;
+text-shadow:0 0 20px black;
+}
+
+/* ANIMAL VIDEO */
+.animalVideo{
+width:55%;
+height:70vh;
+object-fit:contain;
+border-radius:20px;
+box-shadow:0 0 40px rgba(0,0,0,0.6);
+}
+
+/* INFO PANEL */
+.info{
+width:35%;
+color:white;
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+.info h2{
+font-size:48px;
+margin-bottom:15px;
+}
+
+.info p{
+font-size:20px;
+line-height:1.6;
+}
+

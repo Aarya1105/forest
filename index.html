@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Forest Story</title>
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/locomotive-scroll/dist/locomotive-scroll.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="main" data-scroll-container>
+
+<!-- FOREST INTRO -->
+<section class="page" data-scroll-section>
+    <img src="image/forest.jpg" class="bg">
+    <h1 class="title">🌲 Let's Explore The Forest</h1>
+</section>
+
+<!-- TIGER -->
+<section class="page animal" data-scroll-section>
+<video class="animalVideo" src="videos/tiger.mp4" muted loop playsinline></video>
+<div class="info">
+<h2>Tiger</h2>
+<p>Tigers are powerful apex predators ruling dense forests.</p>
+</div>
+</section>
+
+<!-- LION -->
+<section class="page animal" data-scroll-section>
+<video class="animalVideo" src="videos/lion.mp4" muted loop playsinline></video>
+<div class="info">
+<h2>Lion</h2>
+<p>Lions are social big cats known as kings of the jungle.</p>
+</div>
+</section>
+
+<!-- ELEPHANT -->
+<section class="page animal" data-scroll-section>
+<video class="animalVideo" src="videos/elephant.mp4" muted loop playsinline></video>
+<div class="info">
+<h2>Elephant</h2>
+<p>Elephants are intelligent giants with strong family bonds.</p>
+</div>
+</section>
+
+<!-- GIRAFFE -->
+<section class="page animal" data-scroll-section>
+<video class="animalVideo" src="videos/giraffe.mp4" muted loop playsinline></video>
+<div class="info">
+<h2>Giraffe</h2>
+<p>Giraffes are the tallest animals reaching high tree leaves.</p>
+</div>
+</section>
+
+<!-- DEER -->
+<section class="page animal" data-scroll-section>
+<video class="animalVideo" src="videos/deer.mp4" muted loop playsinline></video>
+<div class="info">
+<h2>Deer</h2>
+<p>Deer are graceful herbivores known for speed and alertness.</p>
+</div>
+</section>
+
+<!-- MONKEY -->
+<section class="page animal" data-scroll-section>
+<video class="animalVideo" src="videos/monkey.mp4" muted loop playsinline></video>
+<div class="info">
+<h2>Monkey</h2>
+<p>Monkeys are playful and intelligent tree-dwelling animals.</p>
+</div>
+</section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/locomotive-scroll/dist/locomotive-scroll.min.js"></script>
+
+<script src="main.js"></script>
+
+
+<audio id="bgMusic" autoplay loop >
+    <source src="audio/forest.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
